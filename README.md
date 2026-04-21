@@ -111,13 +111,3 @@ create table if not exists public.user_plans (
   updated_at TIMESTAMP WITH TIME ZONE DEFAULT NOW() NOT NULL
 );
 ```
-
----
-
-## 🤝 Support
-
-For bug reports or questions, open an [issue here](https://github.com/quochuydev/shopify-ai-extension/issues).
-
----
-
-> Made with ❤️ by [@quochuydev](https://github.com/quochuydev)
